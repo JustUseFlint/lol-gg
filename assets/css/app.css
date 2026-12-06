@@ -379,3 +379,4 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
   *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; }
   .rv { opacity: 1; transform: none; }
 }
+@media (max-width: 599px) { .topbar:has(.mini-champ.show) .patch-pill { display: none; } }

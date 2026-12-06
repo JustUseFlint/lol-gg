@@ -1,5 +1,5 @@
-import * as D from './data.js?v=1';
-import * as C from './charts.js?v=1';
+import * as D from './data.js?v=2';
+import * as C from './charts.js?v=2';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
