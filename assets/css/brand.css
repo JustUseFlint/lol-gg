@@ -1,0 +1,98 @@
+/* ==========================================================================
+   LOL.GG brand tokens
+   Every colour, font, radius, spacing and motion value the site uses lives here.
+   To rebrand, edit this file only. See README.md → "Rebranding".
+   ========================================================================== */
+:root {
+  /* Surfaces: cool graphite, slightly blue */
+  --ink-0: #07090c;          /* page background */
+  --ink-1: #0c1016;          /* section surface */
+  --ink-2: #121821;          /* raised card */
+  --ink-3: #1a222d;          /* hover / inputs */
+  --ink-4: #263040;          /* strong borders */
+  --line: rgba(222, 232, 255, 0.08);
+  --line-strong: rgba(222, 232, 255, 0.16);
+
+  /* Text */
+  --text-1: #eef1f4;
+  --text-2: #a9b3bf;
+  --text-3: #707b89;
+
+  /* Brand: "volt" signal colour */
+  --brand: #c6ff4a;
+  --brand-ink: #0b1002;      /* text placed on --brand */
+  --brand-soft: rgba(198, 255, 74, 0.12);
+  --brand-line: rgba(198, 255, 74, 0.35);
+
+  /* Data semantics */
+  --win: #4fe3a4;
+  --win-soft: rgba(79, 227, 164, 0.14);
+  --loss: #ff6e61;
+  --loss-soft: rgba(255, 110, 97, 0.14);
+  --neutral: #8fa6ff;
+  --neutral-soft: rgba(143, 166, 255, 0.14);
+  --estimate: #e9c46a;       /* used for anything modelled, not measured */
+  --estimate-soft: rgba(233, 196, 106, 0.12);
+
+  /* Tier badges (OP.GG tier 1–5) */
+  --tier-1: #c6ff4a;
+  --tier-2: #4fe3a4;
+  --tier-3: #7cc6ff;
+  --tier-4: #e9c46a;
+  --tier-5: #ff8a7a;
+
+  /* Selection */
+  --selection-bg: #c6ff4a;
+  --selection-text: #0b1002;
+
+  /* Type */
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --display-stretch: 122%;   /* Archivo width axis: 62–125 */
+  --font-body: "Geist", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --fs-xs: 0.8125rem;   /* 13 */
+  --fs-sm: 0.9375rem;   /* 15 */
+  --fs-md: 1.0625rem;   /* 17 */
+  --fs-lg: 1.3125rem;   /* 21 */
+  --fs-xl: 1.75rem;     /* 28 */
+  --fs-2xl: clamp(2.1rem, 7vw, 3.4rem);
+  --fs-3xl: clamp(2.6rem, 10vw, 5.6rem);
+
+  /* Spacing scale (4px base) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --gutter: clamp(16px, 4.5vw, 40px);
+  --maxw: 1240px;
+
+  /* Radii */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* Touch */
+  --tap: 44px;
+
+  /* Elevation */
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+  --shadow-pop: 0 30px 80px -20px rgba(0, 0, 0, 0.85);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-1: 160ms;
+  --dur-2: 280ms;
+  --dur-3: 560ms;
+}
